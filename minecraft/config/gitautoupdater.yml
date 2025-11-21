@@ -1,2 +1,2 @@
-{repo_url: 'https://github.com/JurkoDev/dark-magic-pack-autoupdate.git', comment: GitAutoupdater
-    Configuration, branch: Builder, enabled: false, master_branch: "master"}
+{repo_url: 'https://github.com/JurkoDev/minecraft-1.20-meh.git', comment: GitAutoupdater
+    Configuration, branch: Master, enabled: true, master_branch: "master"}
